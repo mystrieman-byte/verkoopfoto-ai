@@ -61,6 +61,76 @@ footer{background:var(--navy);color:#cbd5e1;padding:35px 0}
 @media(max-width:760px){.hero-grid,.grid3{grid-template-columns:1fr}.hero{padding:55px 0}.visual{max-width:480px}.navlink{display:none}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.orderbox{padding:19px}.nav{height:66px}}
 </style>
 </head>
+
+<style>
+.background-options {
+  margin: 25px 0;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+.background-options h3 {
+  margin-top: 0;
+}
+.background-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+}
+.background-choice {
+  display: block;
+  padding: 15px 10px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+}
+.background-choice:has(input:checked) {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+.background-choice input {
+  margin-right: 5px;
+}
+</style>
+
+<div class="background-options">
+  <h3>Kies jouw professionele achtergrond</h3>
+  <p>Selecteer de uitstraling die het beste bij jouw product past.</p>
+
+  <div class="background-grid">
+    <label class="background-choice">
+      <input type="radio" name="backgroundStyle" value="Witte studio" checked>
+      <br>Witte studio
+    </label>
+
+    <label class="background-choice">
+      <input type="radio" name="backgroundStyle" value="Luxe">
+      <br>Luxe
+    </label>
+
+    <label class="background-choice">
+      <input type="radio" name="backgroundStyle" value="Lifestyle">
+      <br>Lifestyle
+    </label>
+
+    <label class="background-choice">
+      <input type="radio" name="backgroundStyle" value="Kleurrijk">
+      <br>Kleurrijk
+    </label>
+
+    <label class="background-choice">
+      <input type="radio" name="backgroundStyle" value="Donker">
+      <br>Donker
+    </label>
+
+    <label class="background-choice">
+      <input type="radio" name="backgroundStyle" value="Zacht pastel">
+      <br>Zacht pastel
+    </label>
+  </div>
+</div>
+
 <body>
 <header><div class="wrap nav">
   <div class="brand"><div class="logo">▧</div><span>VerkoopFoto AI</span></div>
